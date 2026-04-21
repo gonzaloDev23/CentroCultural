@@ -11,13 +11,18 @@
 </head>
 
 <body>
+
+
+
+
+
     <!--HEADER OPCIONES-->
     <header>
         <p>Centro Cultural Ungs</p>
         <!--NAVEGACION-->
         <nav id="nav-principal">
             <a href="#AcercaDeNosotros">Conocenos</a>
-            <a href="#registroAsociado">Inicia Sesion</a>
+            <a href="#registroAsociado">Iniciar Sesion</a>
             <a href="#Mapa">Centros</a>
         </nav>
 
@@ -39,27 +44,27 @@
             </p>
         </div>
         <div class="acerca-grid">
-            <div class="acerca-item">
-                <h3>🌍<a href="#Mapa">Comunidad</a></h3>
+            <a class="acerca-item" href="#Mapa">
+                <h3>🌍Comunidad</h3>
                 <p>Conectamos a vecinos con actividades culturales y educativas.</p>
-            </div>
+            </a>
 
-            <div class="acerca-item">
-                <h3>🎨<a href="#registroAsociado">Talleres</a></h3>
+            <a class="acerca-item" href="#registroAsociado">
+                <h3>🎨Talleres</h3>
                 <p>Difundimos propuestas de arte, tecnología y formación.</p>
-            </div>
+            </a>
 
-            <div class="acerca-item">
-                <h3>🤝<a href="registro.html">Colaboracion</a></h3>
+            <a class="acerca-item" href="registro.html">
+                <h3>🤝Colaboracion</h3>
                 <p>Impulsamos el crecimiento de emprendimientos locales.</p>
-            </div>
+            </a>
         </div>
     </section>
 
 
 
     <section id="registroAsociado">
-        <div class="ventana_registro">
+        <!--<div class="ventana_registro">-->
             <div class="container_registro">
                 <h1>Iniciar Sesion</h1>
                 <form onsubmit="return false;">
@@ -80,19 +85,20 @@
                 <p class="mensaje">Disponible en Android, descargala ya</p>
                 <img src="img/qr.jpg" alt="QR App">
             </div>
-        </div>
-        </div>
+        <!--</div>-->
+        
     </section>
 
     <section id="Mapa">
-        <div class="contenedor-mapa">
+        <!-- <div class="contenedor-mapa"> -->
 
-            <div id="map"></div>
-            <div class="panel-derecho">
-                <input type="text" id="buscador" placeholder="Buscar centro o taller...">
-                <div id="lista_talleres"></div>
+        <div id="map"></div>
+        <div class="panel-derecho">
+            <input type="text" id="buscador" placeholder="Buscar centro o taller...">
+            <div id="lista_talleres"></div>
 
-            </div>
+        </div>
+        <!-- </div> -->
     </section>
 
     <script src="app.js"></script>
